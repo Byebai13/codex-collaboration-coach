@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex 协作教练"
+  short_description: "把粗糙任务塑造成可执行协作流程"
+  default_prompt: "请使用 $codex-collaboration-coach，先帮我把这个粗糙任务塑造成安全、可执行、可验证的协作流程。"
+
+policy:
+  allow_implicit_invocation: true
